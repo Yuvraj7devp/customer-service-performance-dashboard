@@ -155,6 +155,7 @@ Customer-Service-Performance-Dashboard
 - Power BI Service Deployment
 
 ---
+NOTE: -original dataset is part of a training assignment and is not redistributed.
 
 # 👨‍💻 Author
 
